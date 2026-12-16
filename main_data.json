@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Anime_List",
+    "url": "https://redyq.github.io/RQ.online/alist",
+    "log_url": "https://raw.githubusercontent.com/REDYQ/RQ.online/refs/heads/main/logs/alist_debug.jpg",
+    "platforms": "WEB",
+    "status": "ONLINE / BETA"
+  },
+  {
+    "title": "Anime_Music",
+    "url": "https://redyq.github.io/RQ.online/amusic",
+    "log_url": "https://raw.githubusercontent.com/REDYQ/RQ.online/refs/heads/main/logs/amusic_debug.jpg",
+    "platforms": "WEB",
+    "status": "ONLINE / BETA"
+  },
+  {
+    "title": "BR Omsky",
+    "url": "https://t.me",
+    "log_url": "",
+    "platforms": "WEB",
+    "status": "OFFLINE"
+  }
+]
